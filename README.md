@@ -1,2 +1,1 @@
-# pyplay
-general playing with python
+Somewhere safe to play
