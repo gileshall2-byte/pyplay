@@ -8,8 +8,8 @@ from pdf_util import pdf_from_images_in_downloads, pdf_from_front_back_pairs, me
 if __name__ == '__main__':
     # SOURCE="/mnt/chromeos/SMB/c5ca44e8bd26321b18d3623dc5ddbd614019a1f6ffd8310e1eed939bed5ff79c"
     # SOURCE="/mnt/chromeos/PlayFiles/Documents/ScanSnap Home"
-    SOURCE="/mnt/chromeos/MyFiles/Downloads"
-    DEST="/mnt/chromeos/MyFiles/Downloads"
+    SOURCE="~/Downloads"
+    DEST="~/Downloads"
     TODAY_STR = datetime.now().strftime("%Y-%m-%d")
 
     TASK = "merge_pdfs"  # options: split_pdf, images_to_pdf, front_back, merge_pdfs, rename_files
